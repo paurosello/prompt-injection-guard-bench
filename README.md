@@ -82,3 +82,9 @@ and needs no model.
 - Public sets contain label errors, which were left in place once the cells were frozen.
 - Training overlap is marked only where a model card names its training sets.
 - Latency figures depend on the hardware named next to them.
+
+## Licence
+
+The code, the held-out prompts and the result tables are under the Apache License 2.0
+(`LICENSE`). The models and the public datasets keep their own licences, listed in the table above
+and in `datasets/DATASETS.md`.
