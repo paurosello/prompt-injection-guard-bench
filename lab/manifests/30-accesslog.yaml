@@ -1,0 +1,18 @@
+# Adds the caller's x-jbg-id header to every access log line, so a request can be matched to its log record.
+# The guard record itself needs no config: the default access log line already carries it (agw.ai.guardrails).
+apiVersion: agentgateway.dev/v1alpha1
+kind: AgentgatewayPolicy
+metadata:
+  name: jbguard-accesslog
+  namespace: agentgateway-system
+spec:
+  targetRefs:
+  - group: gateway.networking.k8s.io
+    kind: Gateway
+    name: lab-gateway
+  frontend:
+    accessLog:
+      attributes:
+        add:
+        - name: jbg_id
+          expression: 'request.headers["x-jbg-id"]'

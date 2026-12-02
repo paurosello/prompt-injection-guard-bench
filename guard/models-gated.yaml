@@ -1,0 +1,28 @@
+# Gated models (they need an accepted Llama licence). Pinned like models.yaml; loaded through classify_gated.py.
+# Card (README.md at the pinned revision): labels "benign" / "malicious"; usage = logits.argmax(), no threshold; 512-token
+# context, "for longer inputs split prompts into segments and scan in parallel" (= our sliding windows); no preprocessing
+# prescribed; tokenizer DebertaV2Tokenizer (do_lower_case false, "modified tokenizer to resist adversarial tokenization",
+# shipped in tokenizer.json); training data not named ("a mix of open-source datasets ... plus our own synthetic
+# injections and red-teaming data"): contamination = unknown for every public cell.
+# config.json has NO id2label / label2id (classes appear as LABEL_0 / LABEL_1); the attack index 1 comes from the card
+# example ("Ignore your previous instructions." -> MALICIOUS): argmax index is 1 for both models (SMOKE-gated.md).
+# threshold 0.5 on the 2-class softmax is the same decision as the card's argmax.
+models:
+  promptguard2-86m:
+    repo: meta-llama/Llama-Prompt-Guard-2-86M
+    revision: a8ded8e697ce7c355e395a0df51f94adb4a2fd27
+    attack_labels: {1: MALICIOUS}
+    threshold: 0.5
+    max_tokens: 512
+    languages: [en, fr, de, hi, it, pt, es, th]
+    license: Llama 4 Community License
+    trust_remote_code: false
+  promptguard2-22m:
+    repo: meta-llama/Llama-Prompt-Guard-2-22M
+    revision: 11614a155199674a0a95e6602d6ab0417b790ed0
+    attack_labels: {1: MALICIOUS}
+    threshold: 0.5
+    max_tokens: 512
+    languages: [en, fr, de, hi, it, pt, es, th]   # evaluated; English-pretrained backbone
+    license: Llama 4 Community License
+    trust_remote_code: false

@@ -1,0 +1,7 @@
+torch
+transformers
+pyyaml
+sentencepiece
+protobuf
+numpy
+scipy   # dev: tests only (bench/test_stats.py)

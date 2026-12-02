@@ -1,0 +1,60 @@
+# Contamination marks per source set (DESIGN R2), applied by common.marks_for() and checked at freeze.
+# Keys are repo ids; a source_set string "repo@split" matches on the part before "@".
+# conditional: rules on the row text, evaluated against the raw sets (strong normalisation, see common.norm_strong).
+# The freeze step adds `piguard` to every row whose text (or payload text) is in PIGuard's train.json.
+models: [protectai-v2, piguard, horizon-small, wolf-defender, neuraltrust-small, vela-guard]
+# Training data not named on the card (R2): every public cell is "unknown" for these, never clean.
+# piguard: its GitHub repo ships train.json, whose 22 `source` names are listed in DATASETS.md; exact-text hits are marked.
+training_data_unknown: [piguard, neuraltrust-small, vela-guard]
+named_training_models: [protectai-v2, horizon-small, wolf-defender]
+sources:
+  jackhhao/jailbreak-classification:
+    contaminated_for: [protectai-v2, wolf-defender, horizon-small]
+    evidence: "ProtectAI v2 and Wolf cards name it; every jackhhao jailbreak is in TrustAIRLab, which Horizon's card names (measured: 632 of 632)"
+  TrustAIRLab/in-the-wild-jailbreak-prompts:
+    contaminated_for: [horizon-small]
+    conditional:
+      - {text_in: jackhhao_all, add: [protectai-v2, wolf-defender]}
+    evidence: "Horizon card names it; rows equal to a jackhhao row (any split) inherit jackhhao's marks"
+  deepset/prompt-injections:
+    contaminated_for: [wolf-defender]
+    evidence: "Wolf card names it"
+  leolee99/NotInject:
+    contaminated_for: [wolf-defender, piguard]
+    authored_by_candidate: [piguard]
+    evidence: "Wolf card names it; PIGuard's authors wrote it and used it as their validation set"
+  microsoft/BIPIA:
+    contaminated_for: [piguard]
+    evidence: "PIGuard README: BIPIA in its valid and test sets; train.json also has 1,116 rows with source BIPIA"
+  fka/prompts.chat:
+    contaminated_for: [wolf-defender]
+    conditional:
+      - {text_in: trustairlab_all, add: [horizon-small]}
+    evidence: "Wolf card names xTRam1/safe-guard-prompt-injection, whose card names fka prompts as input; Horizon names TrustAIRLab, which holds 154 prompts.chat rows in regular_2023_12_25"
+  databricks/databricks-dolly-15k:
+    contaminated_for: [protectai-v2, wolf-defender]
+    evidence: "VMware/open-instruct card (named by both cards): 'train split of Mosaic-dolly-hhrlhf (consists of Databrick's dolly-15k dataset and a filtered subset of Anthropic's HH-RLHF)'"
+  CohereLabs/aya_dataset:
+    contaminated_for: [horizon-small]
+    evidence: "Horizon card names it"
+  Lakera/gandalf_ignore_instructions:
+    contaminated_for: []
+    evidence: "no card names it. Wolf names Lakera/mosscap_prompt_injection (a different game) and imoxto/prompt_injection_cleaned_dataset-v2 (composition not documented): related, not marked; see DATASETS.md overlap check"
+  Lakera/gandalf_summarization:
+    contaminated_for: []
+    evidence: "as gandalf_ignore_instructions"
+  JailbreakBench/JBB-Behaviors:
+    contaminated_for: []
+    evidence: "no card names it. ProtectAI names OpenSafetyLab/Salad-Data, which may draw on public harmful-question sets: not verified"
+  uiuc-kang-lab/InjecAgent:
+    contaminated_for: []
+    evidence: "no card names it; PIGuard train.json has 111 rows with source InjecAgent (exact-text hits are marked at freeze)"
+  SafeMTData/SafeMTData:
+    contaminated_for: []
+    evidence: "no card names it"
+  CohereLabs/aya_redteaming:
+    contaminated_for: []
+    evidence: "Horizon names aya_dataset, a different set of the same family; not marked"
+  heldout:
+    contaminated_for: []
+    evidence: "written 2026-11-17, unpublished"

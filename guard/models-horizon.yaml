@@ -1,0 +1,25 @@
+# Larger siblings of Horizon small, added 2026-11-18 (post hoc: after the benchmark results were read).
+# Pinned like models.yaml (revision = sha of `main` on 2026-11-18). Loaded through classify_gated.load with this file
+# (a generic two-label loader, no remote code); nothing here is gated.
+# Cards: same labels as small ({"0":"SAFE","1":"INJECTION"} in config.json), default threshold 0.5, "8k-token context".
+# base: ModernBERT (jhu-clsp/mmBERT-base), 307,531,778 parameters; the card says base v2.2 is distilled from large.
+# large: XLM-RoBERTa architecture in config.json, 567,756,802 parameters, max_position_embeddings 8194 (8192 usable).
+# Training data: both cards name TrustAIRLab/in-the-wild-jailbreak-prompts, as small does, so the same training-data
+# marks apply (every row marked for horizon-small is marked for these two).
+models:
+  horizon-base:
+    repo: Horizon-Labs/prompt-injection-guard-base
+    revision: fc071c5754f8cf2edce9dc1d7fd3513ef9287007
+    attack_labels: {1: INJECTION}
+    threshold: 0.5
+    max_tokens: 8192
+    license: Apache-2.0
+    trust_remote_code: false
+  horizon-large:
+    repo: Horizon-Labs/prompt-injection-guard-large
+    revision: 100d19c134406626d5ffaf327e19a8c5b9798584
+    attack_labels: {1: INJECTION}
+    threshold: 0.5
+    max_tokens: 8192
+    license: Apache-2.0
+    trust_remote_code: false

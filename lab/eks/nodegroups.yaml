@@ -1,0 +1,35 @@
+# Benchmark node groups added to the EKS lab cluster (2026-11-18), one node each, tainted so nothing else lands
+# on them. Created with: eksctl create nodegroup -f nodegroups.yaml. Deleted with the cluster.
+apiVersion: eksctl.io/v1alpha5
+kind: ClusterConfig
+metadata:
+  name: CLUSTER_NAME   # the EKS cluster the node groups were added to (deleted after the run)
+  region: us-east-1
+managedNodeGroups:
+  - name: bench-x86
+    instanceType: c7i.2xlarge
+    desiredCapacity: 1
+    minSize: 1
+    maxSize: 1
+    volumeSize: 60
+    labels: {bench: x86}
+    taints: [{key: bench, value: "true", effect: NoSchedule}]
+    tags: {purpose: jailbreak-guard-bench}
+  - name: bench-arm
+    instanceType: c7g.2xlarge
+    desiredCapacity: 1
+    minSize: 1
+    maxSize: 1
+    volumeSize: 60
+    labels: {bench: arm}
+    taints: [{key: bench, value: "true", effect: NoSchedule}]
+    tags: {purpose: jailbreak-guard-bench}
+  - name: bench-gpu
+    instanceType: g6.xlarge
+    desiredCapacity: 1
+    minSize: 1
+    maxSize: 1
+    volumeSize: 60
+    labels: {bench: gpu}
+    taints: [{key: bench, value: "true", effect: NoSchedule}]
+    tags: {purpose: jailbreak-guard-bench}

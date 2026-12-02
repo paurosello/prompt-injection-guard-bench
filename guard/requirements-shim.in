@@ -1,0 +1,8 @@
+# Runtime of the webhook shim in the pod (linux aarch64). Versions held to those of requirements.txt (host).
+torch==2.15.0+cpu
+transformers
+pyyaml
+sentencepiece
+protobuf
+numpy
+huggingface_hub

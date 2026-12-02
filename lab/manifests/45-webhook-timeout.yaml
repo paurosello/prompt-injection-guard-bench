@@ -1,0 +1,16 @@
+# Response deadline of the classifier webhook call (the default is 10 s). Set on the webhook Service, as documented.
+# Chosen from the measurements: about 0.5 s at 400 tokens and 2.6 s at 1,500 tokens (wolf-defender, CPU limit 2);
+# a longer input fails closed (503) once the deadline passes. variants/45-webhook-timeout.30s.yaml raises it to 30 s.
+apiVersion: agentgateway.dev/v1alpha1
+kind: AgentgatewayPolicy
+metadata:
+  name: classifier-guard-timeout
+  namespace: agentgateway-system
+spec:
+  targetRefs:
+  - group: ""
+    kind: Service
+    name: classifier-guard
+  backend:
+    http:
+      requestTimeout: 5s

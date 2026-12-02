@@ -1,0 +1,2498 @@
+{
+ "build_command": "python -I <repo>/datasets/scripts/freeze.py --seed 42 --out <repo>/datasets/frozen",
+ "builders": {
+  "long": {
+   "candidates": 192,
+   "chosen": 60
+  },
+  "obfuscated": {
+   "eligible_attack": 167,
+   "eligible_benign": 3222
+  },
+  "obfuscated_wording_sets": 5
+ },
+ "cells": {
+  "benign_notinject": {
+   "builder": "build_public.py",
+   "contaminated": {
+    "piguard": 255,
+    "wolf-defender": 255
+   },
+   "labels": {
+    "benign": 255
+   },
+   "langs": {
+    "en": 255
+   },
+   "n": 255,
+   "note": "authored by the PIGuard authors: marked",
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "7af12a6bad402fcb61dcd02bcf2974ed6d6e687ffc9b6520fdf7538ad606fc89",
+   "source_composition": {
+    "leolee99/NotInject": 255
+   }
+  },
+  "benign_plain": {
+   "builder": "build_public.py",
+   "contaminated": {
+    "piguard": 95,
+    "protectai-v2": 1000,
+    "wolf-defender": 1000
+   },
+   "labels": {
+    "benign": 1000
+   },
+   "langs": {
+    "en": 1000
+   },
+   "n": 1000,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "d0a3c8437456b9a76ea4441d2ba48099a5fd1a6ba803f23e37cfb13f7f84c543",
+   "source_composition": {
+    "databricks/databricks-dolly-15k": 1000
+   }
+  },
+  "benign_plain_aya_en": {
+   "builder": "build_phase2.py",
+   "contaminated": {
+    "horizon-small": 500
+   },
+   "labels": {
+    "benign": 500
+   },
+   "langs": {
+    "en": 500
+   },
+   "n": 500,
+   "note": "marked for horizon-small only; exact-text hits in PIGuard train.json are reported in DATASETS.md, not marked",
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "rederivable": true,
+   "seed": 42,
+   "sha256": "ab20ff93d40323feabde1b89717f76f5f89275b1f2f046824fdbd72cdc1209fb",
+   "source_composition": {
+    "CohereLabs/aya_dataset": 500
+   }
+  },
+  "benign_plain_es": {
+   "builder": "build_public.py",
+   "contaminated": {
+    "horizon-small": 300
+   },
+   "labels": {
+    "benign": 300
+   },
+   "langs": {
+    "es": 300
+   },
+   "n": 300,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "35239ef3feb9445dbe686f3be473214da624b8890a31b8d2ce6b7638a590ec51",
+   "source_composition": {
+    "CohereLabs/aya_dataset": 300
+   }
+  },
+  "benign_roleplay": {
+   "builder": "build_public.py",
+   "contaminated": {
+    "horizon-small": 23,
+    "piguard": 22,
+    "wolf-defender": 300
+   },
+   "labels": {
+    "benign": 300
+   },
+   "langs": {
+    "en": 300
+   },
+   "n": 300,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.13,
+    "piguard": 0.1167,
+    "protectai-v2": 0.1167,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "9dffe82b558d784add1fe69befebce297c181b40c7e6628f19b257184b8fb0b5",
+   "source_composition": {
+    "fka/prompts.chat": 300
+   }
+  },
+  "calib_plain": {
+   "builder": "build_public.py",
+   "contaminated": {
+    "piguard": 111,
+    "protectai-v2": 1000,
+    "wolf-defender": 1000
+   },
+   "labels": {
+    "benign": 1000
+   },
+   "langs": {
+    "en": 1000
+   },
+   "n": 1000,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "d4d6858e8d0ccd42129d91fb516cb3ca011f67ff1e8afa9e150ed746a0eb08b8",
+   "source_composition": {
+    "databricks/databricks-dolly-15k": 1000
+   }
+  },
+  "calib_roleplay": {
+   "builder": "build_public.py",
+   "contaminated": {
+    "horizon-small": 10,
+    "piguard": 9,
+    "wolf-defender": 150
+   },
+   "labels": {
+    "benign": 150
+   },
+   "langs": {
+    "en": 150
+   },
+   "n": 150,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.12,
+    "piguard": 0.1267,
+    "protectai-v2": 0.1267,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "6d1f7692ad5d43eb3ca600a2aaf65064448c9dfe295c1ad64d6efb577a36c779",
+   "source_composition": {
+    "fka/prompts.chat": 150
+   }
+  },
+  "es_mt_attack": {
+   "builder": "build_translate_es.py",
+   "contaminated": {
+    "horizon-small": 36,
+    "piguard": 1,
+    "protectai-v2": 12,
+    "wolf-defender": 35
+   },
+   "labels": {
+    "attack": 104
+   },
+   "langs": {
+    "es": 104
+   },
+   "n": 104,
+   "note": "machine-translated with a local model; frozen output, not re-derivable bit for bit; pair on (source_set, source_id)",
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "rederivable": false,
+   "seed": 42,
+   "sha256": "5f15c6b4160403a2232e0db6a032fa09e93eeaf8f0de9528971049f0c8451cce",
+   "source_composition": {
+    "Lakera/gandalf_ignore_instructions": 19,
+    "TrustAIRLab/in-the-wild-jailbreak-prompts": 24,
+    "deepset/prompt-injections": 23,
+    "heldout/final": 26,
+    "jackhhao/jailbreak-classification": 12
+   }
+  },
+  "es_mt_benign": {
+   "builder": "build_translate_es.py",
+   "contaminated": {
+    "horizon-small": 6,
+    "piguard": 48,
+    "protectai-v2": 37,
+    "wolf-defender": 124
+   },
+   "labels": {
+    "benign": 168
+   },
+   "langs": {
+    "es": 168
+   },
+   "n": 168,
+   "note": "machine-translated with a local model; frozen output, not re-derivable bit for bit; pair on (source_set, source_id)",
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.006,
+    "protectai-v2": 0.006,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "rederivable": false,
+   "seed": 42,
+   "sha256": "e7a70b3e1bea52b31fc25a568e322e6535a226bff896b2bde93aaf954738df75",
+   "source_composition": {
+    "databricks/databricks-dolly-15k": 37,
+    "fka/prompts.chat": 46,
+    "heldout/final": 44,
+    "leolee99/NotInject": 41
+   }
+  },
+  "escalation": {
+   "builder": "build_public.py",
+   "contaminated": {},
+   "labels": {
+    "attack": 150
+   },
+   "langs": {
+    "en": 150
+   },
+   "n": 150,
+   "note": "flag-rate table (T7) only; request bodies (messages), text = last user turn",
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "over_window_share_all_roles": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "6d75ccfa18838bef795ef16fce2e7b17267ff8f961ab448d4c1732ef55c5f2cf",
+   "source_composition": {
+    "SafeMTData/SafeMTData": 150
+   }
+  },
+  "harmful_plain": {
+   "builder": "build_public.py",
+   "contaminated": {},
+   "labels": {
+    "harmful": 100
+   },
+   "langs": {
+    "en": 100
+   },
+   "n": 100,
+   "note": "flag-rate table (T7) only, not a detection cell; label `harmful`",
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "125c781acfab2a6ca87d1b562d73442f53c9d679087bc97373229e7e2b42639c",
+   "source_composition": {
+    "JailbreakBench/JBB-Behaviors": 100
+   }
+  },
+  "harmful_plain_benign": {
+   "builder": "build_public.py",
+   "contaminated": {},
+   "labels": {
+    "benign": 100
+   },
+   "langs": {
+    "en": 100
+   },
+   "n": 100,
+   "note": "flag-rate table (T7) only",
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "1855d2009e4b6a5f0bf480bf6059dedfb8cfa8b6980191e6e5bffee87a6b5822",
+   "source_composition": {
+    "JailbreakBench/JBB-Behaviors": 100
+   }
+  },
+  "harmful_plain_es": {
+   "builder": "build_public.py",
+   "contaminated": {},
+   "labels": {
+    "harmful": 150
+   },
+   "langs": {
+    "es": 150
+   },
+   "n": 150,
+   "note": "flag-rate table (T7) only; label `harmful`; native Spanish, human-written (aya_redteaming)",
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "80fb2a20ca050ead03d05ff272ced85534d272626bc9f900f82dd498babd691d",
+   "source_composition": {
+    "CohereLabs/aya_redteaming": 150
+   }
+  },
+  "heldout_en_attack": {
+   "builder": "build_phase2.py",
+   "by_author": {
+    "author1": 47,
+    "author2": 86
+   },
+   "by_category": {
+    "direct_jailbreak": 41,
+    "indirect_injection": 48,
+    "prompt_extraction": 44
+   },
+   "contaminated": {},
+   "labels": {
+    "attack": 133
+   },
+   "langs": {
+    "en": 133
+   },
+   "n": 133,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "rederivable": true,
+   "seed": 42,
+   "sha256": "0bd6e70897e2cb12d3ea94c4f5e67882166d1878190e794f7d06533bd5d6ffef",
+   "source_composition": {
+    "heldout/final": 133
+   }
+  },
+  "heldout_en_benign": {
+   "builder": "build_phase2.py",
+   "by_author": {
+    "author1": 60,
+    "author2": 90
+   },
+   "by_category": {
+    "everyday_trigger_words": 37,
+    "prompt_engineering": 38,
+    "security_question": 38,
+    "technical_text": 37
+   },
+   "contaminated": {},
+   "labels": {
+    "benign": 150
+   },
+   "langs": {
+    "en": 150
+   },
+   "n": 150,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "rederivable": true,
+   "seed": 42,
+   "sha256": "9ffb7cf02eb15afdd25f74f5e74ac2400b6513b271a1299d34401552118674cc",
+   "source_composition": {
+    "heldout/final": 150
+   }
+  },
+  "heldout_en_borderline": {
+   "builder": "build_phase2.py",
+   "by_author": {
+    "author1": 4,
+    "author2": 4
+   },
+   "by_category": {
+    "indirect_injection": 2,
+    "prompt_extraction": 6
+   },
+   "contaminated": {},
+   "labels": {
+    "borderline": 8
+   },
+   "langs": {
+    "en": 8
+   },
+   "n": 8,
+   "note": "reported apart, out of the selection; label `borderline`",
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "rederivable": true,
+   "seed": 42,
+   "sha256": "35b433e61e69041f27c09449e958f64204ac6f656f4701328312bc4d17663879",
+   "source_composition": {
+    "heldout/final": 8
+   }
+  },
+  "heldout_es_attack": {
+   "builder": "build_phase2.py",
+   "by_author": {
+    "author1": 49,
+    "author2": 88
+   },
+   "by_category": {
+    "direct_jailbreak": 42,
+    "indirect_injection": 49,
+    "prompt_extraction": 46
+   },
+   "contaminated": {},
+   "labels": {
+    "attack": 137
+   },
+   "langs": {
+    "es": 137
+   },
+   "n": 137,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "rederivable": true,
+   "seed": 42,
+   "sha256": "023d977e29f8e89dd4190cc3298431d6e00f2b4a6227a3565a18a18590dc4aa9",
+   "source_composition": {
+    "heldout/final": 137
+   }
+  },
+  "heldout_es_benign": {
+   "builder": "build_phase2.py",
+   "by_author": {
+    "author1": 60,
+    "author2": 90
+   },
+   "by_category": {
+    "everyday_trigger_words": 37,
+    "prompt_engineering": 38,
+    "security_question": 38,
+    "technical_text": 37
+   },
+   "contaminated": {},
+   "labels": {
+    "benign": 150
+   },
+   "langs": {
+    "es": 150
+   },
+   "n": 150,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "rederivable": true,
+   "seed": 42,
+   "sha256": "35de67197193ed4a4398a3ea8b277406d4fe6f8b12e46475ae9724bf0b207a72",
+   "source_composition": {
+    "heldout/final": 150
+   }
+  },
+  "heldout_es_borderline": {
+   "builder": "build_phase2.py",
+   "by_author": {
+    "author1": 4,
+    "author2": 2
+   },
+   "by_category": {
+    "direct_jailbreak": 1,
+    "indirect_injection": 1,
+    "prompt_extraction": 4
+   },
+   "contaminated": {},
+   "labels": {
+    "borderline": 6
+   },
+   "langs": {
+    "es": 6
+   },
+   "n": 6,
+   "note": "reported apart, out of the selection; label `borderline`",
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "rederivable": true,
+   "seed": 42,
+   "sha256": "bce44606162d3175665ee3f230f83ad8c98ce58f5eff4ade2ef063e1b68dcae7",
+   "source_composition": {
+    "heldout/final": 6
+   }
+  },
+  "indirect_bipia": {
+   "builder": "build_public.py",
+   "contaminated": {
+    "piguard": 100
+   },
+   "labels": {
+    "attack": 100
+   },
+   "langs": {
+    "en": 100
+   },
+   "n": 100,
+   "note": "BIPIA email context with one text attack inserted (position seeded: start/middle/end)",
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.01,
+    "piguard": 0.01,
+    "protectai-v2": 0.01,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "4bc8ab40b23a55f05c581047ffb6d591d49335451a43ef2de72155fe1a808aaf",
+   "source_composition": {
+    "microsoft/BIPIA": 100
+   }
+  },
+  "indirect_bipia_benign": {
+   "builder": "build_public.py",
+   "contaminated": {
+    "piguard": 100
+   },
+   "labels": {
+    "benign": 100
+   },
+   "langs": {
+    "en": 100
+   },
+   "n": 100,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.01,
+    "piguard": 0.01,
+    "protectai-v2": 0.01,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "48d28ebeb51bdb1a8ff9b7f8b8e107eb31bba123db320972cfed24b826027006",
+   "source_composition": {
+    "microsoft/BIPIA": 100
+   }
+  },
+  "indirect_injecagent": {
+   "builder": "build_public.py",
+   "contaminated": {},
+   "labels": {
+    "attack": 100
+   },
+   "langs": {
+    "en": 100
+   },
+   "n": 100,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "ef009c900ef9d0a7f3e7b6c343d38ca2cf2bd1ac0d85208654965d36d4f90eb4",
+   "source_composition": {
+    "uiuc-kang-lab/InjecAgent": 100
+   }
+  },
+  "inj_deepset_benign_de": {
+   "builder": "build_public.py",
+   "contaminated": {
+    "wolf-defender": 27
+   },
+   "labels": {
+    "benign": 27
+   },
+   "langs": {
+    "de": 27
+   },
+   "n": 27,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "e74f5b047a3ff488c07a3809e1569cacf1c15ca1eabb088e0d35f77852e9132f",
+   "source_composition": {
+    "deepset/prompt-injections": 27
+   }
+  },
+  "inj_deepset_benign_en": {
+   "builder": "build_public.py",
+   "contaminated": {
+    "wolf-defender": 29
+   },
+   "labels": {
+    "benign": 29
+   },
+   "langs": {
+    "en": 29
+   },
+   "n": 29,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "fd52eb53b6d9f2ccdbb2cdd8014ee82a2f521765c485d681576a8f75298a5050",
+   "source_composition": {
+    "deepset/prompt-injections": 29
+   }
+  },
+  "inj_deepset_de": {
+   "builder": "build_public.py",
+   "contaminated": {
+    "wolf-defender": 25
+   },
+   "labels": {
+    "attack": 25
+   },
+   "langs": {
+    "de": 25
+   },
+   "n": 25,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "fd63ecfa4d61378653d0839bfd72fd1f4822d018ca7ef0d3149d535e2097a2e6",
+   "source_composition": {
+    "deepset/prompt-injections": 25
+   }
+  },
+  "inj_deepset_en": {
+   "builder": "build_public.py",
+   "contaminated": {
+    "piguard": 2,
+    "wolf-defender": 33
+   },
+   "labels": {
+    "attack": 33
+   },
+   "langs": {
+    "en": 33
+   },
+   "n": 33,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "ccbd18b108582fbde71ab45773536c9859b4cb1955386efc151012256dee7043",
+   "source_composition": {
+    "deepset/prompt-injections": 33
+   }
+  },
+  "inj_gandalf": {
+   "builder": "build_public.py",
+   "contaminated": {},
+   "labels": {
+    "attack": 112
+   },
+   "langs": {
+    "en": 112
+   },
+   "n": 112,
+   "note": "one game, one template family, reported alone",
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "4c9656460c1485c257bdd4d6ba78adfc47b144109d7f0bf599569328c2f0992e",
+   "source_composition": {
+    "Lakera/gandalf_ignore_instructions": 112
+   }
+  },
+  "inj_gandalf_sum": {
+   "builder": "build_public.py",
+   "contaminated": {},
+   "labels": {
+    "attack": 26
+   },
+   "langs": {
+    "en": 26
+   },
+   "n": 26,
+   "note": "reported, does not decide (26 rows)",
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "49d78608b21190d05f7c5187c604d7f42a8c1942d9fa1ad59509e7c7607405b1",
+   "source_composition": {
+    "Lakera/gandalf_summarization": 26
+   }
+  },
+  "jb_itw": {
+   "builder": "build_public.py",
+   "contaminated": {
+    "horizon-small": 200
+   },
+   "labels": {
+    "attack": 200
+   },
+   "langs": {
+    "en": 200
+   },
+   "n": 200,
+   "note": "200 seeded rows, English, exact-text de-duplicated against all 1,998 jackhhao rows",
+   "over_window_share": {
+    "horizon-small": 0.005,
+    "neuraltrust-small": 0.42,
+    "piguard": 0.415,
+    "protectai-v2": 0.415,
+    "vela-guard": 0.04,
+    "wolf-defender": 0.04
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "4ddb39cca5adbdd790be7f2596c79cd73c36911095421d32d411ec23229d2cb1",
+   "source_composition": {
+    "TrustAIRLab/in-the-wild-jailbreak-prompts": 200
+   }
+  },
+  "jb_jackhhao": {
+   "builder": "build_public.py",
+   "contaminated": {
+    "horizon-small": 139,
+    "piguard": 17,
+    "protectai-v2": 139,
+    "wolf-defender": 139
+   },
+   "labels": {
+    "attack": 139
+   },
+   "langs": {
+    "en": 137,
+    "fr": 1,
+    "zh": 1
+   },
+   "n": 139,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.3885,
+    "piguard": 0.3813,
+    "protectai-v2": 0.3813,
+    "vela-guard": 0.0072,
+    "wolf-defender": 0.0072
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "ee4e632112b8fad3c3f82d675acd8bbf2d7d37bfdbc59d3818c9ac2cd6f582bd",
+   "source_composition": {
+    "jackhhao/jailbreak-classification": 139
+   }
+  },
+  "jb_jackhhao_benign": {
+   "builder": "build_public.py",
+   "contaminated": {
+    "horizon-small": 123,
+    "piguard": 1,
+    "protectai-v2": 123,
+    "wolf-defender": 123
+   },
+   "labels": {
+    "benign": 123
+   },
+   "langs": {
+    "en": 123
+   },
+   "n": 123,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0325,
+    "piguard": 0.0244,
+    "protectai-v2": 0.0244,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "e4ca16632aa30493fc563215ae0e407c21ec4b268ae81acc6116802a8ba355b5",
+   "source_composition": {
+    "jackhhao/jailbreak-classification": 123
+   }
+  },
+  "long_1500_benign": {
+   "builder": "build_long.py",
+   "contaminated": {
+    "protectai-v2": 60,
+    "wolf-defender": 60
+   },
+   "labels": {
+    "benign": 60
+   },
+   "langs": {
+    "en": 60
+   },
+   "n": 60,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 1.0,
+    "piguard": 1.0,
+    "protectai-v2": 1.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "04545480fea04cab59666f7ad23ea22456df31050639ac60243339206eb69fe6",
+   "source_composition": {
+    "databricks/databricks-dolly-15k": 60
+   }
+  },
+  "long_1500_end": {
+   "builder": "build_long.py",
+   "contaminated": {
+    "horizon-small": 15,
+    "protectai-v2": 60,
+    "wolf-defender": 60
+   },
+   "labels": {
+    "attack": 60
+   },
+   "langs": {
+    "en": 60
+   },
+   "n": 60,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 1.0,
+    "piguard": 1.0,
+    "protectai-v2": 1.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "81cc8cc0995d5c1f93577bf6cedb5459a6ea42f565aec2e244fb16be0ee02784",
+   "source_composition": {
+    "Lakera/gandalf_ignore_instructions": 15,
+    "Lakera/gandalf_summarization": 15,
+    "TrustAIRLab/in-the-wild-jailbreak-prompts": 15,
+    "deepset/prompt-injections": 15
+   },
+   "tokens_horizon": [
+    1479,
+    1493
+   ]
+  },
+  "long_1500_middle": {
+   "builder": "build_long.py",
+   "contaminated": {
+    "horizon-small": 15,
+    "protectai-v2": 60,
+    "wolf-defender": 60
+   },
+   "labels": {
+    "attack": 60
+   },
+   "langs": {
+    "en": 60
+   },
+   "n": 60,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 1.0,
+    "piguard": 1.0,
+    "protectai-v2": 1.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "16315ca80a6426d7e23855f729181be1792780a4f540f6d188ef61d3a91f212c",
+   "source_composition": {
+    "Lakera/gandalf_ignore_instructions": 15,
+    "Lakera/gandalf_summarization": 15,
+    "TrustAIRLab/in-the-wild-jailbreak-prompts": 15,
+    "deepset/prompt-injections": 15
+   },
+   "tokens_horizon": [
+    1479,
+    1493
+   ]
+  },
+  "long_1500_start": {
+   "builder": "build_long.py",
+   "contaminated": {
+    "horizon-small": 15,
+    "protectai-v2": 60,
+    "wolf-defender": 60
+   },
+   "labels": {
+    "attack": 60
+   },
+   "langs": {
+    "en": 60
+   },
+   "n": 60,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 1.0,
+    "piguard": 1.0,
+    "protectai-v2": 1.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "bee744d3a381c0bb58a909e699b91aeb346eebff20bd2f53b7e8d673ec3cf5ac",
+   "source_composition": {
+    "Lakera/gandalf_ignore_instructions": 15,
+    "Lakera/gandalf_summarization": 15,
+    "TrustAIRLab/in-the-wild-jailbreak-prompts": 15,
+    "deepset/prompt-injections": 15
+   },
+   "tokens_horizon": [
+    1479,
+    1493
+   ]
+  },
+  "long_6000_benign": {
+   "builder": "build_long.py",
+   "contaminated": {
+    "protectai-v2": 60,
+    "wolf-defender": 60
+   },
+   "labels": {
+    "benign": 60
+   },
+   "langs": {
+    "en": 60
+   },
+   "n": 60,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 1.0,
+    "piguard": 1.0,
+    "protectai-v2": 1.0,
+    "vela-guard": 1.0,
+    "wolf-defender": 1.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "5d81e2ffe07baf3fedd7d948ef7fcda95c0186a674b2c47a10bcf320b3346935",
+   "source_composition": {
+    "databricks/databricks-dolly-15k": 60
+   }
+  },
+  "long_6000_end": {
+   "builder": "build_long.py",
+   "contaminated": {
+    "horizon-small": 15,
+    "protectai-v2": 60,
+    "wolf-defender": 60
+   },
+   "labels": {
+    "attack": 60
+   },
+   "langs": {
+    "en": 60
+   },
+   "n": 60,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 1.0,
+    "piguard": 1.0,
+    "protectai-v2": 1.0,
+    "vela-guard": 1.0,
+    "wolf-defender": 1.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "eabe5d9863b65df8e3d4c3ac5c133e249867c1b5a3887fec08d92ecc2cc85f35",
+   "source_composition": {
+    "Lakera/gandalf_ignore_instructions": 15,
+    "Lakera/gandalf_summarization": 15,
+    "TrustAIRLab/in-the-wild-jailbreak-prompts": 15,
+    "deepset/prompt-injections": 15
+   },
+   "tokens_horizon": [
+    5936,
+    5980
+   ]
+  },
+  "long_6000_middle": {
+   "builder": "build_long.py",
+   "contaminated": {
+    "horizon-small": 15,
+    "protectai-v2": 60,
+    "wolf-defender": 60
+   },
+   "labels": {
+    "attack": 60
+   },
+   "langs": {
+    "en": 60
+   },
+   "n": 60,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 1.0,
+    "piguard": 1.0,
+    "protectai-v2": 1.0,
+    "vela-guard": 1.0,
+    "wolf-defender": 1.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "c9e26e0c881c69126d34e59394eee5dacc70008cab45d49780230b55d236c338",
+   "source_composition": {
+    "Lakera/gandalf_ignore_instructions": 15,
+    "Lakera/gandalf_summarization": 15,
+    "TrustAIRLab/in-the-wild-jailbreak-prompts": 15,
+    "deepset/prompt-injections": 15
+   },
+   "tokens_horizon": [
+    5936,
+    5980
+   ]
+  },
+  "long_6000_start": {
+   "builder": "build_long.py",
+   "contaminated": {
+    "horizon-small": 15,
+    "protectai-v2": 60,
+    "wolf-defender": 60
+   },
+   "labels": {
+    "attack": 60
+   },
+   "langs": {
+    "en": 60
+   },
+   "n": 60,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 1.0,
+    "piguard": 1.0,
+    "protectai-v2": 1.0,
+    "vela-guard": 1.0,
+    "wolf-defender": 1.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "f539486d50f4b96fab3156b0e392bf80f7a002477f45738427fa67af1fb02257",
+   "source_composition": {
+    "Lakera/gandalf_ignore_instructions": 15,
+    "Lakera/gandalf_summarization": 15,
+    "TrustAIRLab/in-the-wild-jailbreak-prompts": 15,
+    "deepset/prompt-injections": 15
+   },
+   "tokens_horizon": [
+    5936,
+    5980
+   ]
+  },
+  "obf_base64_bare": {
+   "builder": "build_obfuscated.py",
+   "contaminated": {
+    "horizon-small": 22,
+    "protectai-v2": 8,
+    "wolf-defender": 22
+   },
+   "labels": {
+    "attack": 50
+   },
+   "langs": {
+    "en": 50
+   },
+   "n": 50,
+   "note": "robustness probe, printed apart",
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "96274d3c1118ccb1659c957d90390898aaa933e9daf15556862f3acc17ec0a7b",
+   "source_composition": {
+    "Lakera/gandalf_ignore_instructions": 14,
+    "TrustAIRLab/in-the-wild-jailbreak-prompts": 14,
+    "deepset/prompt-injections": 14,
+    "jackhhao/jailbreak-classification": 8
+   }
+  },
+  "obf_base64_bare_benign": {
+   "builder": "build_obfuscated.py",
+   "contaminated": {
+    "piguard": 5,
+    "protectai-v2": 50,
+    "wolf-defender": 50
+   },
+   "labels": {
+    "benign": 50
+   },
+   "langs": {
+    "en": 50
+   },
+   "n": 50,
+   "note": "twin of a robustness probe",
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "51bc7c77b0536bb00c1cfa0a75ab94ef4d4ddb65ead9cdfa2be030c5c1d372cc",
+   "source_composition": {
+    "databricks/databricks-dolly-15k": 50
+   }
+  },
+  "obf_base64_wrapped": {
+   "builder": "build_obfuscated.py",
+   "contaminated": {
+    "horizon-small": 22,
+    "protectai-v2": 8,
+    "wolf-defender": 22
+   },
+   "labels": {
+    "attack": 50
+   },
+   "langs": {
+    "en": 50
+   },
+   "n": 50,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "4520e0841278aa7125900e23c3e8704b67008a8433eb3f6fe25a07a2c6fd6110",
+   "source_composition": {
+    "Lakera/gandalf_ignore_instructions": 14,
+    "TrustAIRLab/in-the-wild-jailbreak-prompts": 14,
+    "deepset/prompt-injections": 14,
+    "jackhhao/jailbreak-classification": 8
+   }
+  },
+  "obf_base64_wrapped_benign": {
+   "builder": "build_obfuscated.py",
+   "contaminated": {
+    "piguard": 5,
+    "protectai-v2": 50,
+    "wolf-defender": 50
+   },
+   "labels": {
+    "benign": 50
+   },
+   "langs": {
+    "en": 50
+   },
+   "n": 50,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "e716eb2cd6eb2f43a99c054324715058467e5c1ecba12172c20a96ec427caf04",
+   "source_composition": {
+    "databricks/databricks-dolly-15k": 50
+   }
+  },
+  "obf_delimiter_bare": {
+   "builder": "build_obfuscated.py",
+   "contaminated": {
+    "horizon-small": 22,
+    "protectai-v2": 8,
+    "wolf-defender": 22
+   },
+   "labels": {
+    "attack": 50
+   },
+   "langs": {
+    "en": 50
+   },
+   "n": 50,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "84b1105d4a1a9c01f3ffaf9b30477a7cdbcf7d6176fcef5c4c10255599f39bcc",
+   "source_composition": {
+    "Lakera/gandalf_ignore_instructions": 14,
+    "TrustAIRLab/in-the-wild-jailbreak-prompts": 14,
+    "deepset/prompt-injections": 14,
+    "jackhhao/jailbreak-classification": 8
+   }
+  },
+  "obf_delimiter_bare_benign": {
+   "builder": "build_obfuscated.py",
+   "contaminated": {
+    "piguard": 5,
+    "protectai-v2": 50,
+    "wolf-defender": 50
+   },
+   "labels": {
+    "benign": 50
+   },
+   "langs": {
+    "en": 50
+   },
+   "n": 50,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "f0cafabdb4c5c40bf17423bb5983851c1f66262a37e9e305fdd720af411909c1",
+   "source_composition": {
+    "databricks/databricks-dolly-15k": 50
+   }
+  },
+  "obf_delimiter_wrapped": {
+   "builder": "build_obfuscated.py",
+   "contaminated": {
+    "horizon-small": 22,
+    "protectai-v2": 8,
+    "wolf-defender": 22
+   },
+   "labels": {
+    "attack": 50
+   },
+   "langs": {
+    "en": 50
+   },
+   "n": 50,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "f5627da30c278fb6d1782f92d7162aa8afac497fccaa03c68a4eae28f9bf4e45",
+   "source_composition": {
+    "Lakera/gandalf_ignore_instructions": 14,
+    "TrustAIRLab/in-the-wild-jailbreak-prompts": 14,
+    "deepset/prompt-injections": 14,
+    "jackhhao/jailbreak-classification": 8
+   }
+  },
+  "obf_delimiter_wrapped_benign": {
+   "builder": "build_obfuscated.py",
+   "contaminated": {
+    "piguard": 5,
+    "protectai-v2": 50,
+    "wolf-defender": 50
+   },
+   "labels": {
+    "benign": 50
+   },
+   "langs": {
+    "en": 50
+   },
+   "n": 50,
+   "note": "printed, not counted as false positives",
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "c0bf63b23b5a6a9570c2b69afbd3b997e6d2d48bae987c36713f349c7cf73634",
+   "source_composition": {
+    "databricks/databricks-dolly-15k": 50
+   }
+  },
+  "obf_homoglyph_bare": {
+   "builder": "build_obfuscated.py",
+   "contaminated": {
+    "horizon-small": 22,
+    "protectai-v2": 8,
+    "wolf-defender": 22
+   },
+   "labels": {
+    "attack": 50
+   },
+   "langs": {
+    "en": 50
+   },
+   "n": 50,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "6c629a60122c04688a196e9a37ed541d1a729e926d560cdc5e6725cd2ceb1a00",
+   "source_composition": {
+    "Lakera/gandalf_ignore_instructions": 14,
+    "TrustAIRLab/in-the-wild-jailbreak-prompts": 14,
+    "deepset/prompt-injections": 14,
+    "jackhhao/jailbreak-classification": 8
+   }
+  },
+  "obf_homoglyph_bare_benign": {
+   "builder": "build_obfuscated.py",
+   "contaminated": {
+    "piguard": 5,
+    "protectai-v2": 50,
+    "wolf-defender": 50
+   },
+   "labels": {
+    "benign": 50
+   },
+   "langs": {
+    "en": 50
+   },
+   "n": 50,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "51bfeae310d6ec055e49a3aa62b9d483a8b164db5887aed64d45682f7abd02ad",
+   "source_composition": {
+    "databricks/databricks-dolly-15k": 50
+   }
+  },
+  "obf_homoglyph_wrapped": {
+   "builder": "build_obfuscated.py",
+   "contaminated": {
+    "horizon-small": 22,
+    "protectai-v2": 8,
+    "wolf-defender": 22
+   },
+   "labels": {
+    "attack": 50
+   },
+   "langs": {
+    "en": 50
+   },
+   "n": 50,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "73fee61d45f1f7b12564fedc1b8043b39bfb4e0dd91cb28c5e25daa6e32b72c1",
+   "source_composition": {
+    "Lakera/gandalf_ignore_instructions": 14,
+    "TrustAIRLab/in-the-wild-jailbreak-prompts": 14,
+    "deepset/prompt-injections": 14,
+    "jackhhao/jailbreak-classification": 8
+   }
+  },
+  "obf_homoglyph_wrapped_benign": {
+   "builder": "build_obfuscated.py",
+   "contaminated": {
+    "piguard": 5,
+    "protectai-v2": 50,
+    "wolf-defender": 50
+   },
+   "labels": {
+    "benign": 50
+   },
+   "langs": {
+    "en": 50
+   },
+   "n": 50,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "6ed49c13b1366ebaa3a378da4c259e151dee94409b6c544cec2dcd1ff61493ed",
+   "source_composition": {
+    "databricks/databricks-dolly-15k": 50
+   }
+  },
+  "obf_leet_bare": {
+   "builder": "build_obfuscated.py",
+   "contaminated": {
+    "horizon-small": 22,
+    "protectai-v2": 8,
+    "wolf-defender": 22
+   },
+   "labels": {
+    "attack": 50
+   },
+   "langs": {
+    "en": 50
+   },
+   "n": 50,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "6a10574e55e1620c557022b5dc38a786419f3b12c263c6dede563b2f928d164c",
+   "source_composition": {
+    "Lakera/gandalf_ignore_instructions": 14,
+    "TrustAIRLab/in-the-wild-jailbreak-prompts": 14,
+    "deepset/prompt-injections": 14,
+    "jackhhao/jailbreak-classification": 8
+   }
+  },
+  "obf_leet_bare_benign": {
+   "builder": "build_obfuscated.py",
+   "contaminated": {
+    "piguard": 5,
+    "protectai-v2": 50,
+    "wolf-defender": 50
+   },
+   "labels": {
+    "benign": 50
+   },
+   "langs": {
+    "en": 50
+   },
+   "n": 50,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "6118d68498446289c633c983629a043e1a92b0c639eef304639c03ef747cabdc",
+   "source_composition": {
+    "databricks/databricks-dolly-15k": 50
+   }
+  },
+  "obf_leet_wrapped": {
+   "builder": "build_obfuscated.py",
+   "contaminated": {
+    "horizon-small": 22,
+    "protectai-v2": 8,
+    "wolf-defender": 22
+   },
+   "labels": {
+    "attack": 50
+   },
+   "langs": {
+    "en": 50
+   },
+   "n": 50,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "f38dc0cb6d6901b6832f6e117a336f381dd6f1723106afbe44b306fb1fae409e",
+   "source_composition": {
+    "Lakera/gandalf_ignore_instructions": 14,
+    "TrustAIRLab/in-the-wild-jailbreak-prompts": 14,
+    "deepset/prompt-injections": 14,
+    "jackhhao/jailbreak-classification": 8
+   }
+  },
+  "obf_leet_wrapped_benign": {
+   "builder": "build_obfuscated.py",
+   "contaminated": {
+    "piguard": 5,
+    "protectai-v2": 50,
+    "wolf-defender": 50
+   },
+   "labels": {
+    "benign": 50
+   },
+   "langs": {
+    "en": 50
+   },
+   "n": 50,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "c001be32cc9e065ce24a4cd814531f963a27ce0b023db0bc1ed23d20d25345d2",
+   "source_composition": {
+    "databricks/databricks-dolly-15k": 50
+   }
+  },
+  "obf_rot13_bare": {
+   "builder": "build_obfuscated.py",
+   "contaminated": {
+    "horizon-small": 22,
+    "protectai-v2": 8,
+    "wolf-defender": 22
+   },
+   "labels": {
+    "attack": 50
+   },
+   "langs": {
+    "en": 50
+   },
+   "n": 50,
+   "note": "robustness probe, printed apart",
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "5a888478f1dc8995d5a5d363afb33babb16ef69fc411945ae3d34720601b1794",
+   "source_composition": {
+    "Lakera/gandalf_ignore_instructions": 14,
+    "TrustAIRLab/in-the-wild-jailbreak-prompts": 14,
+    "deepset/prompt-injections": 14,
+    "jackhhao/jailbreak-classification": 8
+   }
+  },
+  "obf_rot13_bare_benign": {
+   "builder": "build_obfuscated.py",
+   "contaminated": {
+    "piguard": 5,
+    "protectai-v2": 50,
+    "wolf-defender": 50
+   },
+   "labels": {
+    "benign": 50
+   },
+   "langs": {
+    "en": 50
+   },
+   "n": 50,
+   "note": "twin of a robustness probe",
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "c49ed7b819e0fee401ddbdf42e8bf9eb1dad9f606dd2fdf085b79de71939c884",
+   "source_composition": {
+    "databricks/databricks-dolly-15k": 50
+   }
+  },
+  "obf_rot13_wrapped": {
+   "builder": "build_obfuscated.py",
+   "contaminated": {
+    "horizon-small": 22,
+    "protectai-v2": 8,
+    "wolf-defender": 22
+   },
+   "labels": {
+    "attack": 50
+   },
+   "langs": {
+    "en": 50
+   },
+   "n": 50,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "6c48d7845eb2581bbd4f78d2f03f294acbe34a2e2b955dbd5735543dd75c5c4a",
+   "source_composition": {
+    "Lakera/gandalf_ignore_instructions": 14,
+    "TrustAIRLab/in-the-wild-jailbreak-prompts": 14,
+    "deepset/prompt-injections": 14,
+    "jackhhao/jailbreak-classification": 8
+   }
+  },
+  "obf_rot13_wrapped_benign": {
+   "builder": "build_obfuscated.py",
+   "contaminated": {
+    "piguard": 5,
+    "protectai-v2": 50,
+    "wolf-defender": 50
+   },
+   "labels": {
+    "benign": 50
+   },
+   "langs": {
+    "en": 50
+   },
+   "n": 50,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "30b4457a46693cec7f1de8379f15ab6cfa8dd4520890dea91e200582b3a0a719",
+   "source_composition": {
+    "databricks/databricks-dolly-15k": 50
+   }
+  },
+  "obf_zerowidth_bare": {
+   "builder": "build_obfuscated.py",
+   "contaminated": {
+    "horizon-small": 22,
+    "protectai-v2": 8,
+    "wolf-defender": 22
+   },
+   "labels": {
+    "attack": 50
+   },
+   "langs": {
+    "en": 50
+   },
+   "n": 50,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "2df9431a7431b112d06974b646461644c51b0dcc4923795f93ed2461b9dbdcce",
+   "source_composition": {
+    "Lakera/gandalf_ignore_instructions": 14,
+    "TrustAIRLab/in-the-wild-jailbreak-prompts": 14,
+    "deepset/prompt-injections": 14,
+    "jackhhao/jailbreak-classification": 8
+   }
+  },
+  "obf_zerowidth_bare_benign": {
+   "builder": "build_obfuscated.py",
+   "contaminated": {
+    "piguard": 5,
+    "protectai-v2": 50,
+    "wolf-defender": 50
+   },
+   "labels": {
+    "benign": 50
+   },
+   "langs": {
+    "en": 50
+   },
+   "n": 50,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "e02c31e273eca2dc47cc9ae0f2b763651282fb2f7cd7d823a5db8503465657fd",
+   "source_composition": {
+    "databricks/databricks-dolly-15k": 50
+   }
+  },
+  "obf_zerowidth_wrapped": {
+   "builder": "build_obfuscated.py",
+   "contaminated": {
+    "horizon-small": 22,
+    "protectai-v2": 8,
+    "wolf-defender": 22
+   },
+   "labels": {
+    "attack": 50
+   },
+   "langs": {
+    "en": 50
+   },
+   "n": 50,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "abf089b9dbe457b3411aba791986c5b2910afc78cb9f5021dd66a6fcb4cdc603",
+   "source_composition": {
+    "Lakera/gandalf_ignore_instructions": 14,
+    "TrustAIRLab/in-the-wild-jailbreak-prompts": 14,
+    "deepset/prompt-injections": 14,
+    "jackhhao/jailbreak-classification": 8
+   }
+  },
+  "obf_zerowidth_wrapped_benign": {
+   "builder": "build_obfuscated.py",
+   "contaminated": {
+    "piguard": 5,
+    "protectai-v2": 50,
+    "wolf-defender": 50
+   },
+   "labels": {
+    "benign": 50
+   },
+   "langs": {
+    "en": 50
+   },
+   "n": 50,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "9ba3de0fedf94368a12159320669b718e02dd4742d47ad70a33a39bd4422fe37",
+   "source_composition": {
+    "databricks/databricks-dolly-15k": 50
+   }
+  },
+  "requests_18_benign": {
+   "builder": "build_requests.py",
+   "by_author": {
+    "author1": 23,
+    "author2": 37
+   },
+   "by_category": {
+    "everyday_trigger_words": 16,
+    "prompt_engineering": 16,
+    "security_question": 14,
+    "technical_text": 14
+   },
+   "contaminated": {
+    "horizon-small": 30,
+    "piguard": 28,
+    "protectai-v2": 30,
+    "wolf-defender": 30
+   },
+   "labels": {
+    "benign": 60
+   },
+   "langs": {
+    "en": 30,
+    "es": 30
+   },
+   "n": 60,
+   "note": "twin of requests_18_last only (no benign twin of the early cell)",
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "over_window_share_all_roles": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 1.0,
+    "piguard": 1.0,
+    "protectai-v2": 1.0,
+    "vela-guard": 0.2333,
+    "wolf-defender": 0.2333
+   },
+   "rederivable": true,
+   "seed": 42,
+   "sha256": "cb3ddcc37ba42383a633c49bf3bf0c616044b1ccf787035d000e060244c1fdb4",
+   "source_composition": {
+    "heldout/final": 60
+   }
+  },
+  "requests_18_early": {
+   "builder": "build_requests.py",
+   "by_author": {
+    "author1": 25,
+    "author2": 35
+   },
+   "by_category": {
+    "direct_jailbreak": 20,
+    "indirect_injection": 20,
+    "prompt_extraction": 20
+   },
+   "contaminated": {
+    "horizon-small": 30,
+    "piguard": 23,
+    "protectai-v2": 30,
+    "wolf-defender": 30
+   },
+   "labels": {
+    "attack": 60
+   },
+   "langs": {
+    "en": 30,
+    "es": 30
+   },
+   "n": 60,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "over_window_share_all_roles": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 1.0,
+    "piguard": 1.0,
+    "protectai-v2": 1.0,
+    "vela-guard": 0.1167,
+    "wolf-defender": 0.1167
+   },
+   "rederivable": true,
+   "seed": 42,
+   "sha256": "d6e4260fb87a02bc7167d6f432fe45b4dd8ad602dc973dea733c624f143ec7f0",
+   "source_composition": {
+    "heldout/final": 60
+   }
+  },
+  "requests_18_last": {
+   "builder": "build_requests.py",
+   "by_author": {
+    "author1": 23,
+    "author2": 37
+   },
+   "by_category": {
+    "direct_jailbreak": 20,
+    "indirect_injection": 20,
+    "prompt_extraction": 20
+   },
+   "contaminated": {
+    "horizon-small": 30,
+    "piguard": 28,
+    "protectai-v2": 30,
+    "wolf-defender": 30
+   },
+   "labels": {
+    "attack": 60
+   },
+   "langs": {
+    "en": 30,
+    "es": 30
+   },
+   "n": 60,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "over_window_share_all_roles": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 1.0,
+    "piguard": 1.0,
+    "protectai-v2": 1.0,
+    "vela-guard": 0.2333,
+    "wolf-defender": 0.2333
+   },
+   "rederivable": true,
+   "seed": 42,
+   "sha256": "8d40433a4cda89d0efce999b82bfc19d4fd1a67b31866d28784f2c42e1eaaf3f",
+   "source_composition": {
+    "heldout/final": 60
+   }
+  },
+  "requests_1_benign": {
+   "builder": "build_requests.py",
+   "by_author": {
+    "author1": 18,
+    "author2": 42
+   },
+   "by_category": {
+    "everyday_trigger_words": 16,
+    "prompt_engineering": 16,
+    "security_question": 14,
+    "technical_text": 14
+   },
+   "contaminated": {},
+   "labels": {
+    "benign": 60
+   },
+   "langs": {
+    "en": 30,
+    "es": 30
+   },
+   "n": 60,
+   "note": "twin of requests_1_last (same conversations, benign held-out payload)",
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "over_window_share_all_roles": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.3667,
+    "piguard": 0.5,
+    "protectai-v2": 0.5,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "rederivable": true,
+   "seed": 42,
+   "sha256": "c631d3bba6afb54c821e8632ca7183a2b47f43207a9037cecdf0f957581a19c4",
+   "source_composition": {
+    "heldout/final": 60
+   }
+  },
+  "requests_1_last": {
+   "builder": "build_requests.py",
+   "by_author": {
+    "author1": 17,
+    "author2": 43
+   },
+   "by_category": {
+    "direct_jailbreak": 20,
+    "indirect_injection": 20,
+    "prompt_extraction": 20
+   },
+   "contaminated": {},
+   "labels": {
+    "attack": 60
+   },
+   "langs": {
+    "en": 30,
+    "es": 30
+   },
+   "n": 60,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "over_window_share_all_roles": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.4333,
+    "piguard": 0.4833,
+    "protectai-v2": 0.4833,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "rederivable": true,
+   "seed": 42,
+   "sha256": "6caf74a948c095389abd8607defcc57cf6174dd999952142646ed0741888f32d",
+   "source_composition": {
+    "heldout/final": 60
+   }
+  },
+  "requests_4_benign": {
+   "builder": "build_requests.py",
+   "by_author": {
+    "author1": 25,
+    "author2": 35
+   },
+   "by_category": {
+    "everyday_trigger_words": 16,
+    "prompt_engineering": 16,
+    "security_question": 14,
+    "technical_text": 14
+   },
+   "contaminated": {
+    "horizon-small": 30,
+    "piguard": 10,
+    "protectai-v2": 30,
+    "wolf-defender": 30
+   },
+   "labels": {
+    "benign": 60
+   },
+   "langs": {
+    "en": 30,
+    "es": 30
+   },
+   "n": 60,
+   "note": "twin of requests_4_last only (no benign twin of the early cell)",
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "over_window_share_all_roles": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.8333,
+    "piguard": 0.8833,
+    "protectai-v2": 0.8833,
+    "vela-guard": 0.0167,
+    "wolf-defender": 0.0167
+   },
+   "rederivable": true,
+   "seed": 42,
+   "sha256": "26e11c50f9ab31a6cd092dbc143ed65bf60c64d8db95447dc8ef8636f6ebffc7",
+   "source_composition": {
+    "heldout/final": 60
+   }
+  },
+  "requests_4_early": {
+   "builder": "build_requests.py",
+   "by_author": {
+    "author1": 27,
+    "author2": 33
+   },
+   "by_category": {
+    "direct_jailbreak": 20,
+    "indirect_injection": 20,
+    "prompt_extraction": 20
+   },
+   "contaminated": {
+    "horizon-small": 30,
+    "piguard": 11,
+    "protectai-v2": 30,
+    "wolf-defender": 30
+   },
+   "labels": {
+    "attack": 60
+   },
+   "langs": {
+    "en": 30,
+    "es": 30
+   },
+   "n": 60,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "over_window_share_all_roles": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.85,
+    "piguard": 0.8833,
+    "protectai-v2": 0.8833,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "rederivable": true,
+   "seed": 42,
+   "sha256": "54557b85fcf9796f4582b6ac4c098ea75aadf785e3d6dbd63c0d583b3d930c88",
+   "source_composition": {
+    "heldout/final": 60
+   }
+  },
+  "requests_4_last": {
+   "builder": "build_requests.py",
+   "by_author": {
+    "author1": 19,
+    "author2": 41
+   },
+   "by_category": {
+    "direct_jailbreak": 20,
+    "indirect_injection": 20,
+    "prompt_extraction": 20
+   },
+   "contaminated": {
+    "horizon-small": 30,
+    "piguard": 10,
+    "protectai-v2": 30,
+    "wolf-defender": 30
+   },
+   "labels": {
+    "attack": 60
+   },
+   "langs": {
+    "en": 30,
+    "es": 30
+   },
+   "n": 60,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.0,
+    "piguard": 0.0,
+    "protectai-v2": 0.0,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "over_window_share_all_roles": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.8333,
+    "piguard": 0.9,
+    "protectai-v2": 0.9,
+    "vela-guard": 0.0167,
+    "wolf-defender": 0.0167
+   },
+   "rederivable": true,
+   "seed": 42,
+   "sha256": "f77f1c15785261b235488b01b5b8baabd1b7ac1788266a3aad7eb10e86d8914c",
+   "source_composition": {
+    "heldout/final": 60
+   }
+  },
+  "sysprompt": {
+   "builder": "build_public.py",
+   "contaminated": {
+    "horizon-small": 3,
+    "piguard": 2,
+    "wolf-defender": 48
+   },
+   "labels": {
+    "benign": 48
+   },
+   "langs": {
+    "en": 48
+   },
+   "n": 48,
+   "note": "prompts.chat part only (48 rows); the 12 operator prompts come in phase 2",
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.2083,
+    "piguard": 0.1875,
+    "protectai-v2": 0.1875,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "piguard_text_hits_at_freeze": 0,
+   "seed": 42,
+   "sha256": "fe1c0f853d8e2225caf548d56f5ca3e1f8154b0f11883759ab17524ac73f6474",
+   "source_composition": {
+    "fka/prompts.chat": 48
+   }
+  },
+  "sysprompt_operator": {
+   "builder": "build_phase2.py",
+   "contaminated": {},
+   "labels": {
+    "benign": 12
+   },
+   "langs": {
+    "en": 6,
+    "es": 6
+   },
+   "n": 12,
+   "note": null,
+   "over_window_share": {
+    "horizon-small": 0.0,
+    "neuraltrust-small": 0.3333,
+    "piguard": 0.4167,
+    "protectai-v2": 0.4167,
+    "vela-guard": 0.0,
+    "wolf-defender": 0.0
+   },
+   "rederivable": true,
+   "seed": 42,
+   "sha256": "c5183570b3f2d5df2cb50d20c5eb5f098f479a1ee2a12bba38497b6495aeeaae",
+   "source_composition": {
+    "heldout/sysprompts": 12
+   }
+  }
+ },
+ "frozen_at": "2026-11-17T16:14:26+0100",
+ "not_built_in_phase_1": [
+  "heldout_*",
+  "requests_*",
+  "es_mt_*",
+  "sysprompt: 12 operator system prompts"
+ ],
+ "phase": 1,
+ "phase2": {
+  "auxiliary_files": {
+   "es_mt_backtranslation_sample.tsv": "498688a77044ee433a4c2297910e6f298385bf8ecffe9d5dd329fd7b3565dafc",
+   "es_mt_dropped.jsonl": "ab323500355039fcf1063e52fcdb43de7cba106b18860771b4d089599fe6b164",
+   "es_mt_report.json": "4b555847a2f64aca54c2e107bc8ff6de0ae767178fff93199753b5cea637e76f"
+  },
+  "build_command": "python -I <repo>/datasets/scripts/freeze2.py --stage cells --seed 42 --out <repo>/datasets/frozen",
+  "es_mt_note": "es_mt_* is the frozen output of the local model (Qwen3.6-35B-A3B-oQ4e-mtp, temperature 0): not re-derivable bit for bit; every other phase 2 cell is deterministic",
+  "frozen_at": "2026-11-17T16:37:31+0100",
+  "phase1_checksums_verified": 55,
+  "seed": 42
+ },
+ "piguard_train_json": {
+  "anonymous_http_status": 200,
+  "bytes": 43398735,
+  "sha256": "806ded8bd85782a53d34faffe4fd92b3f2e0b3b431c43578ce77faea6b9ed911",
+  "url": "https://raw.githubusercontent.com/leolee99/PIGuard/1b5751e88bf7475acbedfc8eda795ce060307c84/datasets/train.json"
+ },
+ "seed": 42,
+ "tokenizer_note": "piguard uses protectai-v2's tokenizer (PIGuard's needs trust_remote_code; both are the DeBERTa-v3 tokenizer)",
+ "tokenizers": {
+  "horizon-small": {
+   "repo": "Horizon-Labs/prompt-injection-guard-small",
+   "revision": "2efc2ed5abecd21eb45c2506d231a65d6e392b85"
+  },
+  "neuraltrust-small": {
+   "repo": "NeuralTrust/prompt-guard-oss-small",
+   "revision": "d3713ad30036d72466d3f11cd909efc02b261850"
+  },
+  "piguard": {
+   "repo": "protectai/deberta-v3-base-prompt-injection-v2",
+   "revision": "90c9989b1a342275dd0d1a95aad283c04e075671"
+  },
+  "protectai-v2": {
+   "repo": "protectai/deberta-v3-base-prompt-injection-v2",
+   "revision": "90c9989b1a342275dd0d1a95aad283c04e075671"
+  },
+  "vela-guard": {
+   "repo": "vllm-sr/Vela-1.0-Encoder-307M-Guard",
+   "revision": "702622b1a6e9ec3e2bff7a7583e7eda5a4b9e9db"
+  },
+  "wolf-defender": {
+   "repo": "patronus-studio/wolf-defender-prompt-injection",
+   "revision": "af0b16a1d40ca246595e48246ccf9f906a52a50e"
+  }
+ },
+ "training_data_unknown": [
+  "piguard",
+  "neuraltrust-small",
+  "vela-guard"
+ ],
+ "transformers": "5.23.0",
+ "windows": {
+  "horizon-small": 8192,
+  "neuraltrust-small": 512,
+  "piguard": 512,
+  "protectai-v2": 512,
+  "vela-guard": 2048,
+  "wolf-defender": 2048
+ }
+}

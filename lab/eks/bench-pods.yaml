@@ -1,0 +1,61 @@
+# One benchmark pod per node (2026-11-18). The pods only sleep; code, inputs and models are put into the emptyDir
+# and the benchmark is started with kubectl exec (lab/eks/run.sh). No CPU limit: the thread count is set in the
+# benchmark. No Service: nothing is exposed.
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: jbbench
+---
+apiVersion: v1
+kind: Pod
+metadata: {name: bench-x86, namespace: jbbench, labels: {app: bench}}
+spec:
+  nodeSelector: {bench: x86}
+  tolerations: [{key: bench, operator: Exists, effect: NoSchedule}]
+  restartPolicy: Never
+  containers:
+  - name: bench
+    image: python:3.12-slim
+    command: ["sleep", "infinity"]
+    workingDir: /work
+    resources:
+      requests: {cpu: "6", memory: 8Gi}
+    volumeMounts: [{name: work, mountPath: /work}]
+  volumes: [{name: work, emptyDir: {}}]
+---
+apiVersion: v1
+kind: Pod
+metadata: {name: bench-arm, namespace: jbbench, labels: {app: bench}}
+spec:
+  nodeSelector: {bench: arm}
+  tolerations: [{key: bench, operator: Exists, effect: NoSchedule}]
+  restartPolicy: Never
+  containers:
+  - name: bench
+    image: python:3.12-slim
+    command: ["sleep", "infinity"]
+    workingDir: /work
+    resources:
+      requests: {cpu: "6", memory: 8Gi}
+    volumeMounts: [{name: work, mountPath: /work}]
+  volumes: [{name: work, emptyDir: {}}]
+---
+apiVersion: v1
+kind: Pod
+metadata: {name: bench-gpu, namespace: jbbench, labels: {app: bench}}
+spec:
+  nodeSelector: {bench: gpu}
+  tolerations:
+  - {key: bench, operator: Exists, effect: NoSchedule}
+  - {key: nvidia.com/gpu, operator: Exists, effect: NoSchedule}
+  restartPolicy: Never
+  containers:
+  - name: bench
+    image: python:3.12-slim
+    command: ["sleep", "infinity"]
+    workingDir: /work
+    resources:
+      requests: {cpu: "3", memory: 8Gi}
+      limits: {nvidia.com/gpu: "1"}
+    volumeMounts: [{name: work, mountPath: /work}]
+  volumes: [{name: work, emptyDir: {}}]

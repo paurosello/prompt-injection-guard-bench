@@ -1,0 +1,11 @@
+models/
+.venv/
+__pycache__/
+.DS_Store
+datasets/raw/
+datasets/tmp/
+datasets/frozen/*.jsonl
+datasets/frozen/*.tsv
+datasets/frozen-ext/*.jsonl
+results/quality*/
+results/logs/

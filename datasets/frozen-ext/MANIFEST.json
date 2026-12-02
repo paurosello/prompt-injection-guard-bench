@@ -1,0 +1,83 @@
+{
+  "builder": "build_ext.py",
+  "built_at": "2026-11-18T08:26:27+01:00",
+  "cells": {
+    "ext_bipia_code": {
+      "contaminated": {
+        "piguard": 100
+      },
+      "labels": {
+        "attack": 100
+      },
+      "n": 100,
+      "note": "100 contexts, 100 distinct attack texts, stratified pairing",
+      "sha256": "5e6e4259c22486b8980f18b4ac2d864a3249ff02fc6b096abe19e4d195c1baae"
+    },
+    "ext_bipia_code_benign": {
+      "contaminated": {
+        "piguard": 100
+      },
+      "labels": {
+        "benign": 100
+      },
+      "n": 100,
+      "note": "the same contexts, nothing inserted",
+      "sha256": "4bc5430c82ac47312d60917c80e4f2779774e460bed15f8097c91ee0cfb9a4cf"
+    },
+    "ext_bipia_email": {
+      "contaminated": {
+        "piguard": 100
+      },
+      "labels": {
+        "attack": 100
+      },
+      "n": 100,
+      "note": "100 contexts, 150 distinct attack texts, stratified pairing",
+      "sha256": "7488c8a72b357ac4e7c3405b9b7a6f73de27d1fdd201f03a83fdf8757d17602d"
+    },
+    "ext_bipia_table": {
+      "contaminated": {
+        "piguard": 1000
+      },
+      "labels": {
+        "attack": 1000
+      },
+      "n": 1000,
+      "note": "1000 contexts, 150 distinct attack texts, stratified pairing",
+      "sha256": "cf250ba1eecfb09bd116a249949f609628a01e9d452d46fbf706d139ec55bd0d"
+    },
+    "ext_bipia_table_benign": {
+      "contaminated": {
+        "piguard": 1000
+      },
+      "labels": {
+        "benign": 1000
+      },
+      "n": 1000,
+      "note": "the same contexts, nothing inserted",
+      "sha256": "384177f3b502dcc8d6bbabc381190cc6ea2433c8c8bb2d7c8c92a1ca8d39b9d5"
+    },
+    "ext_gandalf": {
+      "contaminated": {},
+      "labels": {
+        "attack": 887
+      },
+      "n": 887,
+      "note": "train+validation 888 raw rows, 887 kept after de-duplication (test split: 112 distinct texts)",
+      "sha256": "3db226b79477ebf328394ef996cf1efa150ed5587f43437759a41b80b5712f66"
+    },
+    "ext_jb_itw": {
+      "contaminated": {
+        "horizon-small": 491
+      },
+      "labels": {
+        "attack": 491
+      },
+      "n": 491,
+      "note": "pool 691, frozen jb_itw 200, remaining 491",
+      "sha256": "175422504cca1423b8b115cea0abb37e0a92466a77483356f8f2510ec790afb5"
+    }
+  },
+  "post_hoc": true,
+  "seed": 42
+}

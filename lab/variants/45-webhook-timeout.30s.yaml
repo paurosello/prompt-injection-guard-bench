@@ -1,0 +1,14 @@
+# Documented method: a policy on the webhook Service sets the response deadline of the webhook call.
+apiVersion: agentgateway.dev/v1alpha1
+kind: AgentgatewayPolicy
+metadata:
+  name: classifier-guard-timeout
+  namespace: agentgateway-system
+spec:
+  targetRefs:
+  - group: ""
+    kind: Service
+    name: classifier-guard
+  backend:
+    http:
+      requestTimeout: 30s

@@ -1,0 +1,33 @@
+# Recommended gateway policy, Audit variant: the classifier webhook only, no regex entry (changed 2026-11-18).
+# Run in this form on EKS on 2026-11-18 (captures/eks/). The local lab captures used the four docs regex sets first
+# and then this webhook entry (those policies are kept in variants/20-guard-policy.rx*.yaml).
+# Reject variant: variants/20-guard-policy.recommended-reject.yaml. failureMode FailClosed, as run in the lab.
+apiVersion: agentgateway.dev/v1alpha1
+kind: AgentgatewayPolicy
+metadata:
+  name: jailbreak-guard
+  namespace: agentgateway-system
+spec:
+  targetRefs:
+    - group: gateway.networking.k8s.io
+      kind: HTTPRoute
+      name: llm
+    - group: gateway.networking.k8s.io
+      kind: HTTPRoute
+      name: llm-cluster
+    - group: gateway.networking.k8s.io
+      kind: HTTPRoute
+      name: echo
+  backend:
+    ai:
+      promptGuard:
+        request:
+          - webhook:
+              backendRef:
+                kind: Service
+                name: classifier-guard
+                port: 8000
+              headers:
+                x-jbg-id: request.headers["x-jbg-id"]
+              action: Audit
+              failureMode: FailClosed

@@ -1,0 +1,60 @@
+# Pinned 2026-11-17. revision = sha of `main` on that date.
+models:
+  protectai-v2:
+    repo: protectai/deberta-v3-base-prompt-injection-v2
+    revision: 90c9989b1a342275dd0d1a95aad283c04e075671
+    attack_labels: {1: INJECTION}
+    threshold: 0.5
+    max_tokens: 512
+    languages: [en]
+    license: Apache-2.0
+    trust_remote_code: false
+  piguard:
+    repo: leolee99/PIGuard
+    revision: dd78b24e330193a22d2293ac66922dd4f982f563
+    attack_labels: {1: injection}
+    threshold: 0.5
+    max_tokens: 512
+    languages: [en]
+    license: MIT
+    trust_remote_code: true
+    status: measured   # remote code reviewed, see SMOKE.md
+  horizon-small:
+    repo: Horizon-Labs/prompt-injection-guard-small
+    revision: 2efc2ed5abecd21eb45c2506d231a65d6e392b85
+    attack_labels: {1: INJECTION}
+    threshold: 0.5
+    max_tokens: 8192
+    languages: [en, de, fr, es, pt, it, nl, pl, ru, uk, tr, ar, hi, zh, ja, ko, vi, id, th]
+    license: Apache-2.0
+    trust_remote_code: false
+  wolf-defender:
+    repo: patronus-studio/wolf-defender-prompt-injection
+    revision: af0b16a1d40ca246595e48246ccf9f906a52a50e
+    attack_labels: {1: INJECTION}
+    threshold: 0.5
+    max_tokens: 2048
+    languages: [en, de]
+    license: Apache-2.0
+    trust_remote_code: false
+  neuraltrust-small:
+    repo: NeuralTrust/prompt-guard-oss-small
+    revision: d3713ad30036d72466d3f11cd909efc02b261850
+    attack_labels: {1: jailbreak}
+    threshold: 0.5
+    max_tokens: 512
+    languages: [ca, de, en, es, fr, gl, it, pt, tr]
+    license: MIT
+    trust_remote_code: false
+  vela-guard:
+    repo: vllm-sr/Vela-1.0-Encoder-307M-Guard
+    revision: 702622b1a6e9ec3e2bff7a7583e7eda5a4b9e9db
+    attack_labels: {1: jailbreak}
+    threshold: 0.5
+    max_tokens: 2048   # DESIGN R5: card gives 32,768 capacity, no window policy; 2048 = smallest stated window in its architecture family (our choice)
+    languages: [unspecified-multilingual]
+    license: Apache-2.0
+    trust_remote_code: false
+  llama-prompt-guard-2:
+    repo: meta-llama/Llama-Prompt-Guard-2-86M
+    status: not-measured-gated
